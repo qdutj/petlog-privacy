@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>宠物记录本 · 隐私政策（安卓版）</title>
+<style>body{font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;max-width:760px;margin:0 auto;padding:20px;color:#222}h1{font-size:24px}h2{font-size:19px;margin-top:28px}table{border-collapse:collapse;width:100%}th,td{border:1px solid #ddd;padding:8px;text-align:left;vertical-align:top}code{background:#f4f4f4;padding:1px 4px}.meta{color:#666;font-size:14px}.sum{background:#f6f8f6;padding:12px;border-left:4px solid #5b6b5a}</style>
+</head>
+<body>
+<h1>宠物记录本 · 隐私政策（安卓版）</h1>
+<p class="meta">生效日期：2026-12-13。适用版本：1.0.0 起。</p>
+
+<h2>一、一句话</h2>
+<div class="sum"><strong>宠物记录本完全免费。宠物档案、喂药、喂食、驱虫疫苗、体重和花销记录只存在这台设备上，不上传、不同步、不建账号。应用只在您同意本政策之后联网：启动时华为移动服务初始化，以及向华为应用市场检查本应用有没有新版本。开发者看不到您的任何记录。</strong></div>
+
+<h2>二、我们处理哪些信息</h2>
+<p>以下内容均由您自己录入，并只保存在本机应用私有目录：</p>
+<ol>
+<li><strong>宠物档案</strong>：名字、类别、品种、性别、生日、到家日、备注、本地头像。名字必填，其余可以跳过。</li>
+<li><strong>照护记录</strong>：喂药疗程（药名、用法用量原文、每日次数与时刻、开始与结束方式、备注）及每次已喂/跳过记录；喂食记录；驱虫、疫苗、体检、洗澡等到期计划与完成记录；体重；花销（日期、金额、分类、备注）。</li>
+<li><strong>导出文件</strong>：您主动生成的备份文件或 CSV，保存位置由您在系统文件选择器里决定。</li>
+</ol>
+<p>本应用不读取通讯录、短信、相册或位置；不收集设备标识用于画像；不接入广告或统计 SDK；不使用人工智能模型处理您的数据。</p>
+
+<h2>三、我们不做什么（每一条都可验证）</h2>
+<ul>
+<li><strong>不上传您的任何记录</strong>。应用申请的网络权限只用于华为组件，全部发生在您同意本政策之后，只有两件事：① 启动时华为移动服务初始化（华为应用市场上架要求）；② 由华为应用更新组件向华为应用市场查询本应用有没有新版本（只发送本应用包名与版本号）。这些请求都不包含宠物、药品、体重、金额等业务数据。</li>
+<li><strong>不建账号、不登录、不同步云端</strong>，也不参与系统云备份；开发者没有任何存放您记录的服务器。</li>
+<li><strong>不向任何第三方共享、转让或公开披露您的记录。</strong></li>
+<li><strong>只做记录，不做诊断</strong>：本应用不判断病情、不推荐药物或剂量、不给体重标准区间；药名与用法用量由您原样填写。</li>
+</ul>
+
+<h2>四、我们申请的权限</h2>
+<table>
+<tr><th>权限</th><th>用途</th><th>不给会怎样</th></tr>
+<tr><td><code>POST_NOTIFICATIONS</code>（发送通知）</td><td>把喂药时刻和到期提醒显示在通知栏；安卓 13 及以上会在您第一次打开提醒时才询问</td><td>到点不弹通知，其他功能照常</td></tr>
+<tr><td><code>SCHEDULE_EXACT_ALARM</code>（闹钟和提醒）</td><td>让喂药和到期提醒尽量准点</td><td>提醒可能晚一些，其他功能照常</td></tr>
+<tr><td><code>RECEIVE_BOOT_COMPLETED</code>（开机后运行）</td><td>手机重启后重新登记提醒</td><td>重启后提醒可能不再响，重新打开应用可恢复</td></tr>
+<tr><td><code>INTERNET</code>、<code>ACCESS_NETWORK_STATE</code>（网络）</td><td>仅用于华为移动服务初始化与检查应用更新（由华为应用更新组件带入）</td><td>收不到新版本提示，其他功能照常</td></tr>
+<tr><td><code>REQUEST_INSTALL_PACKAGES</code>（安装应用）</td><td>仅用于您在华为更新提示里选择更新后，安装本应用自己的新版本（由华为应用更新组件带入）；不会安装其他应用</td><td>可到华为应用市场更新，其他功能照常</td></tr>
+<tr><td><code>GET_COMMON_DATA</code>（华为应用市场通信）</td><td>华为应用更新组件与华为应用市场之间传递更新信息；不读取您的记录</td><td>无法在应用内检查新版本，其他功能照常</td></tr>
+</table>
+<p>通知里只写「某只宠物有一件照护事项」这类必要信息；<strong>不写药名、剂量、体重、金额或备注</strong>。提醒可在应用内关闭。</p>
+
+<h2>五、数据存在哪、怎么删</h2>
+<ul>
+<li>存在本设备应用私有目录（数据库、头像与备份临时文件），其他应用无法读取。</li>
+<li><strong>备份/导出</strong>：「我的 → 备份到文件 / 导出 CSV」，保存位置由您选择；备份文件由您自己保管，发给别人就等于把内容交给对方。</li>
+<li><strong>删除</strong>：可删除单条记录、删除宠物及其照护数据；「我的 → 清除全部数据」可一次清空。清空不可恢复，请先备份。</li>
+<li>卸载应用即删除全部本机数据。</li>
+</ul>
+
+<h2>六、未成年人</h2>
+<p>本应用供成年人记录家庭宠物的照护信息。若您未满 14 周岁，请在监护人指导下使用。</p>
+
+<h2>七、联系我们</h2>
+<p>客服邮箱：<strong>x2ai_tech@163.com</strong>。有关本政策或数据的问题，可通过此邮箱联系。</p>
+
+<h2>八、变更</h2>
+<p>政策变更会随版本更新发布，并在应用内「我的 → 隐私政策」保持常驻可查阅入口。</p>
+</body>
+</html>
