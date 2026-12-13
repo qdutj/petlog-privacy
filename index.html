@@ -1,13 +1,113 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-CN">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>宠物记录本 · 隐私政策</title>
-<style>body{font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;max-width:640px;margin:0 auto;padding:24px 18px;color:#222}a{color:#2f6f4e}</style>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>宠物记录本 隐私政策</title>
+<style>
+  body{font-family:-apple-system,"HarmonyOS Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+       line-height:1.75;max-width:760px;margin:0 auto;padding:22px 20px 40px;
+       color:#1a1a1a;background:#fff;font-size:15px}
+  h1{font-size:21px;margin:0 0 6px}
+  h2{font-size:17px;margin-top:26px}
+  .meta{color:#667085;font-size:13px;margin-top:0}
+  .sum{background:#eef3fe;border-radius:10px;padding:14px 16px;margin:16px 0}
+  .warn{background:#fbf3f2;border-radius:10px;padding:12px 14px;margin:12px 0}
+  li{margin:5px 0}
+  table{border-collapse:collapse;width:100%;font-size:14px;margin:10px 0}
+  th,td{border:1px solid #e1e5ec;padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:#f5f7fa}
+  code{background:#f0f2f5;padding:1px 4px;border-radius:4px;font-size:13px;word-break:break-all}
+  @media (prefers-color-scheme: dark){
+    body{background:#131313;color:#e8e6e3}
+    .sum{background:#1a2233}
+    .warn{background:#2b1d1c}
+    th,td{border-color:#353a42}
+    th{background:#1c1f24}
+    code{background:#22252a}
+    .meta{color:#9a9a9a}
+  }
+</style>
 </head>
 <body>
 <h1>宠物记录本 · 隐私政策</h1>
-<p>请选择查看版本：</p>
-<ul><li><a href="android.html">安卓版隐私政策</a></li></ul>
-<p>联系邮箱：x2ai_tech@163.com</p>
+<p>开发者：田杰</p>
+<p class="meta">生效日期：2026-12-13</p>
+
+<div class="sum">
+<h2 style="margin-top:0">一、一句话</h2>
+<p>宠物记录本不申请网络访问权限，不需要注册账号，不收集你的个人信息。你记下的宠物档案、喂药、喂食、护理、体重和花销，只保存在这台设备上，我们看不到，也拿不到。</p>
+</div>
+
+<h2>二、我们收集哪些信息</h2>
+<p>无。本应用不收集、不上传任何个人信息，也不收集设备标识。</p>
+<p>你在本应用里录入的内容只写进这台设备上本应用的私有存储（数据库、设置文件和头像文件），具体见下一节。</p>
+
+<h2>三、这台设备上保存了哪些内容</h2>
+<p>以下每一项都是你自己填写或点选的，用于在本应用里显示、排提醒和导出：</p>
+<table>
+  <tr><th>内容</th><th>保存的字段</th></tr>
+  <tr><td>宠物档案</td><td>名字、类别（猫 / 狗 / 其他或你填的文字）、品种、性别、生日、到家日、头像、备注、是否归档、排列顺序</td></tr>
+  <tr><td>喂药疗程</td><td>宠物、药名、用法用量（原样保存你填的文字）、每天几次及每次的时刻、开始日、结束方式（天数 / 结束日 / 长期）、备注、进行中或已结束</td></tr>
+  <tr><td>喂药记录</td><td>宠物、对应疗程、计划时刻、实际完成时刻、已喂或跳过、执行人（如「妈妈」，可不填）、备注</td></tr>
+  <tr><td>喂食记录</td><td>喂了哪几只宠物、时刻、食物（可不填）、执行人（可不填）</td></tr>
+  <tr><td>护理计划（疫苗、驱虫、体检、洗澡等）</td><td>宠物、类型、名称、周期（几天或几个月）、上次完成日、提前几天提醒、提醒时刻、是否开启</td></tr>
+  <tr><td>护理记录</td><td>对应计划、完成日、备注</td></tr>
+  <tr><td>体重</td><td>宠物、日期、体重、备注</td></tr>
+  <tr><td>花销</td><td>宠物（或全家共用）、日期、金额、分类、备注</td></tr>
+  <tr><td>应用设置</td><td>本应用自己的开关状态（例如是否已同意本政策、评价邀请是否出现过），以及你添加到桌面的卡片编号</td></tr>
+</table>
+<p><b>头像</b>：只有在你主动于系统图片选择器里选了一张照片时，本应用才会读取这一张，并复制一份保存在本应用的私有目录里；不读取相册里的其他照片，也不申请相册权限。</p>
+<p>本应用只做记录，不对宠物的健康状况作判断，也不给出用药意见。药名、用法用量都按你填写的原样保存和显示；宠物身体不适请找兽医。</p>
+
+<h2>四、到点通知与桌面卡片</h2>
+<div class="warn">
+<p><b>通知只显示宠物名字和要做的事，不显示药名。</b>到了疗程时刻或护理到期时，系统会发出一条通知，标题类似「咪咪 · 20:00 喂药」或「咪咪 · 疫苗今天到期」，正文是固定的一句话。通知里不包含药名、用法用量和备注。</p>
+<p>通知可能出现在锁屏和通知栏上，宠物名字可能被身边的人看到。</p>
+<p><b>桌面卡片</b>：如果你把本应用的卡片添加到桌面，卡片同样只显示宠物名字、时刻和「喂药」「疫苗」这类动作，不显示药名、用法用量和备注。卡片内容只在这台设备上生成。</p>
+</div>
+
+<h2>五、我们不做什么（每一条都可验证）</h2>
+<ul>
+  <li>不申请网络访问权限。你可以在系统「应用信息 → 权限」里核对。</li>
+  <li>不上传、不同步、不备份到云端。无需注册，没有登录，没有服务器。</li>
+  <li>开发者无法访问你的任何数据。</li>
+  <li>不读取通讯录、短信、位置，不读取剪贴板，不收集设备标识用于画像，不使用人工智能模型处理你的内容。</li>
+  <li>不集成任何第三方 SDK，不含广告。</li>
+  <li>不向任何第三方共享、转让、公开披露你的信息。</li>
+</ul>
+<p>评价邀请：在你完成第一个疗程，或累计记下 5 次喂药且安装满 3 天后，本应用会显示一次评价邀请（「去评价 / 提意见 / 以后再说」），最多出现一次。只有你点「去评价」时，才会打开由系统（华为应用市场）提供的评分窗口；本应用不会向它传递你的任何记录。不评价也不影响任何功能。</p>
+
+<h2>六、权限</h2>
+<table>
+  <tr><th>权限</th><th>用途</th><th>不给会怎样</th></tr>
+  <tr>
+    <td><code>ohos.permission.PUBLISH_AGENT_REMINDER</code>（代理提醒）</td>
+    <td>在疗程时刻和护理到期时，由系统代为发出一条提醒通知</td>
+    <td>记录和查看照常，只是到点不会弹出通知</td>
+  </tr>
+</table>
+<p>本应用只申请这一项系统权限：代理提醒。除此之外，不申请网络访问、通讯录、位置、日历、相机、麦克风、存储、读取剪贴板等其他系统权限。你可以在系统「应用信息 → 权限」里核对。</p>
+<p>通知是否显示，还取决于你在系统设置里是否允许本应用发通知；没开时，本应用会如实提示「到点不会弹出提醒」。系统对每个应用能同时排好的提醒条数有上限，几天不打开本应用时，系统只能提前排好最近的提醒，打开本应用后会自动补上。</p>
+
+<h2>七、备份、导出与删除</h2>
+<ul>
+  <li>存放位置：本设备上本应用的私有目录（数据库、设置文件与头像文件），其他应用无法读取。</li>
+  <li>备份：「我的 → 导出备份文件」会生成一个备份文件（含全部记录和头像）。<b>保存到哪里，由你在系统文件选择器里自己决定</b>；本应用不申请存储权限，也不会把备份传到任何地方。备份文件里有你的全部记录，请自行妥善保管。</li>
+  <li>恢复：从你选择的备份文件恢复时，会先显示文件里有几只宠物、多少条记录，你确认后才会用它<b>覆盖</b>本机现有记录。不是本应用的备份文件不会被导入。</li>
+  <li>导出表格：可导出喂药记录、体重记录、花销记录三份 CSV 表格，保存位置同样由你选择。</li>
+  <li>备份、恢复、导出全部免费，一直可用。</li>
+  <li>删除：花销、体重、护理计划和喂药疗程可在各自的编辑页里删除；不再养的宠物可以归档（停止提醒、保留记录）；卸载应用即删除本机上的全部数据。系统里已经排好的提醒会随数据一并取消。</li>
+  <li>全部删除：在「我的 → 清除全部数据」确认后，会删除本机上的全部宠物、疗程、喂药 / 喂食 / 护理记录、体重、花销和头像，并取消系统里已排好的提醒，删除后不能恢复。</li>
+</ul>
+
+<h2>八、未成年人</h2>
+<p>本应用面向成年人。若你未满 14 周岁，请在监护人指导下使用。</p>
+
+<h2>九、联系我们</h2>
+<p>客服邮箱：x2ai_tech@163.com</p>
+
+<h2>十、变更</h2>
+<p>政策变更会随版本更新发布，并在应用内「我的 → 隐私政策」保持常驻可查阅入口。</p>
 </body>
 </html>
